@@ -1,0 +1,14 @@
+{
+	"admin/status/poemgr": {
+		"title": "PoE",
+		"order": 60,
+		"action": {
+			"type": "view",
+			"path": "poemgr"
+		},
+		"depends": {
+			"acl": [ "luci-app-poemgr" ],
+			"uci": { "poemgr": true }
+		}
+	}
+}

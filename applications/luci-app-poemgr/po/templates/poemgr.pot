@@ -1,0 +1,333 @@
+msgid ""
+msgstr "Content-Type: text/plain; charset=UTF-8"
+
+#: applications/luci-app-poemgr/htdocs/luci-static/resources/view/poemgr.js:143
+msgid "%s W (output %s)"
+msgstr ""
+
+#: applications/luci-app-poemgr/htdocs/luci-static/resources/view/poemgr.js:117
+msgid "Built in, no firmware upload needed"
+msgstr ""
+
+#: applications/luci-app-poemgr/htdocs/luci-static/resources/view/poemgr.js:321
+msgid "Cancel"
+msgstr ""
+
+#: applications/luci-app-poemgr/htdocs/luci-static/resources/view/poemgr.js:35
+msgid "Capacitance too high"
+msgstr ""
+
+#: applications/luci-app-poemgr/htdocs/luci-static/resources/view/poemgr.js:168
+msgid "Class"
+msgstr ""
+
+#: applications/luci-app-poemgr/htdocs/luci-static/resources/view/poemgr.js:38
+msgid "Classification error"
+msgstr ""
+
+#: applications/luci-app-poemgr/htdocs/luci-static/resources/view/poemgr.js:279
+#: applications/luci-app-poemgr/htdocs/luci-static/resources/view/poemgr.js:288
+msgid "Close"
+msgstr ""
+
+#: applications/luci-app-poemgr/htdocs/luci-static/resources/view/poemgr.js:132
+msgid "Controller details"
+msgstr ""
+
+#: applications/luci-app-poemgr/htdocs/luci-static/resources/view/poemgr.js:115
+#: applications/luci-app-poemgr/htdocs/luci-static/resources/view/poemgr.js:117
+#: applications/luci-app-poemgr/htdocs/luci-static/resources/view/poemgr.js:119
+msgid "Controller firmware"
+msgstr ""
+
+#: applications/luci-app-poemgr/htdocs/luci-static/resources/view/poemgr.js:169
+msgid "Current"
+msgstr ""
+
+#: applications/luci-app-poemgr/htdocs/luci-static/resources/view/poemgr.js:170
+msgid "Details"
+msgstr ""
+
+#: applications/luci-app-poemgr/htdocs/luci-static/resources/view/poemgr.js:176
+msgid "Disabled"
+msgstr ""
+
+#: applications/luci-app-poemgr/htdocs/luci-static/resources/view/poemgr.js:99
+msgid "Disabled in /etc/config/poemgr"
+msgstr ""
+
+#: applications/luci-app-poemgr/htdocs/luci-static/resources/view/poemgr.js:231
+msgid ""
+"Download the current UniFi Switch Flex (USF5P) firmware from Ubiquiti and "
+"upload it here. The PoE controller firmware is extracted from it and kept "
+"across system upgrades; the uploaded image is deleted afterwards."
+msgstr ""
+
+#: applications/luci-app-poemgr/htdocs/luci-static/resources/view/poemgr.js:375
+msgid "Enabling PoE failed: %s"
+msgstr ""
+
+#: applications/luci-app-poemgr/htdocs/luci-static/resources/view/poemgr.js:352
+msgid "Enabling PoE…"
+msgstr ""
+
+#: applications/luci-app-poemgr/htdocs/luci-static/resources/view/poemgr.js:301
+msgid ""
+"Extracting the PoE controller firmware from the uploaded image. This takes "
+"about ten seconds."
+msgstr ""
+
+#: applications/luci-app-poemgr/htdocs/luci-static/resources/view/poemgr.js:234
+msgid "Firmware file"
+msgstr ""
+
+#: applications/luci-app-poemgr/htdocs/luci-static/resources/view/poemgr.js:309
+msgid "Firmware installed"
+msgstr ""
+
+#: applications/luci-app-poemgr/root/usr/share/rpcd/acl.d/luci-app-poemgr.json:3
+msgid "Grant access to PoE status and PoE controller firmware installation"
+msgstr ""
+
+#: applications/luci-app-poemgr/htdocs/luci-static/resources/view/poemgr.js:325
+msgid "Install anyway"
+msgstr ""
+
+#: applications/luci-app-poemgr/htdocs/luci-static/resources/view/poemgr.js:248
+msgid "Install the rtl8238b-fw-install package to upload the firmware."
+msgstr ""
+
+#: applications/luci-app-poemgr/htdocs/luci-static/resources/view/poemgr.js:331
+msgid "Installation failed"
+msgstr ""
+
+#: applications/luci-app-poemgr/htdocs/luci-static/resources/view/poemgr.js:336
+msgid "Installation failed: %s"
+msgstr ""
+
+#: applications/luci-app-poemgr/htdocs/luci-static/resources/view/poemgr.js:235
+msgid "Installed (%1024.2mB, %s)"
+msgstr ""
+
+#: applications/luci-app-poemgr/htdocs/luci-static/resources/view/poemgr.js:121
+msgid "Installed, not loaded yet"
+msgstr ""
+
+#: applications/luci-app-poemgr/htdocs/luci-static/resources/view/poemgr.js:299
+msgid "Installing firmware…"
+msgstr ""
+
+#: applications/luci-app-poemgr/htdocs/luci-static/resources/view/poemgr.js:168
+msgid "Limit"
+msgstr ""
+
+#: applications/luci-app-poemgr/htdocs/luci-static/resources/view/poemgr.js:254
+msgid "Load firmware and enable PoE"
+msgstr ""
+
+#: applications/luci-app-poemgr/htdocs/luci-static/resources/view/poemgr.js:354
+msgid ""
+"Loading the firmware into the PoE controller and applying the PoE "
+"configuration. This takes about half a minute."
+msgstr ""
+
+#: applications/luci-app-poemgr/htdocs/luci-static/resources/view/poemgr.js:115
+msgid "Needs firmware that OpenWrt cannot load yet"
+msgstr ""
+
+#: applications/luci-app-poemgr/htdocs/luci-static/resources/view/poemgr.js:36
+msgid "No device connected"
+msgstr ""
+
+#: applications/luci-app-poemgr/htdocs/luci-static/resources/view/poemgr.js:286
+msgid "No output"
+msgstr ""
+
+#: applications/luci-app-poemgr/htdocs/luci-static/resources/view/poemgr.js:236
+msgid "Not installed"
+msgstr ""
+
+#: applications/luci-app-poemgr/htdocs/luci-static/resources/view/poemgr.js:105
+msgid "Not running, see the system log for details"
+msgstr ""
+
+#: applications/luci-app-poemgr/htdocs/luci-static/resources/view/poemgr.js:101
+msgid "Not running: the PoE controller firmware has to be uploaded first"
+msgstr ""
+
+#: applications/luci-app-poemgr/htdocs/luci-static/resources/view/poemgr.js:103
+msgid ""
+"Not running: the PoE controller firmware is installed but not loaded. If "
+"this persists, check the system log."
+msgstr ""
+
+#: applications/luci-app-poemgr/htdocs/luci-static/resources/view/poemgr.js:97
+msgid "Not running: this PoE controller is not supported by OpenWrt yet"
+msgstr ""
+
+#: applications/luci-app-poemgr/htdocs/luci-static/resources/view/poemgr.js:37
+msgid "Over current"
+msgstr ""
+
+#: applications/luci-app-poemgr/htdocs/luci-static/resources/view/poemgr.js:31
+msgid "Over temperature"
+msgstr ""
+
+#: applications/luci-app-poemgr/htdocs/luci-static/resources/view/poemgr.js:107
+#: applications/luci-app-poemgr/htdocs/luci-static/resources/view/poemgr.js:386
+#: applications/luci-app-poemgr/root/usr/share/luci/menu.d/luci-app-poemgr.json:3
+msgid "PoE"
+msgstr ""
+
+#: applications/luci-app-poemgr/htdocs/luci-static/resources/view/poemgr.js:369
+msgid "PoE configuration applied"
+msgstr ""
+
+#: applications/luci-app-poemgr/htdocs/luci-static/resources/view/poemgr.js:112
+#: applications/luci-app-poemgr/htdocs/luci-static/resources/view/poemgr.js:134
+msgid "PoE controller"
+msgstr ""
+
+#: applications/luci-app-poemgr/htdocs/luci-static/resources/view/poemgr.js:227
+msgid "PoE controller firmware"
+msgstr ""
+
+#: applications/luci-app-poemgr/htdocs/luci-static/resources/view/poemgr.js:139
+msgid "PoE input"
+msgstr ""
+
+#: applications/luci-app-poemgr/htdocs/luci-static/resources/view/poemgr.js:364
+msgid "PoE is not running"
+msgstr ""
+
+#: applications/luci-app-poemgr/htdocs/luci-static/resources/view/poemgr.js:168
+msgid "Port"
+msgstr ""
+
+#: applications/luci-app-poemgr/htdocs/luci-static/resources/view/poemgr.js:188
+#: applications/luci-app-poemgr/htdocs/luci-static/resources/view/poemgr.js:205
+msgid "Port %d"
+msgstr ""
+
+#: applications/luci-app-poemgr/htdocs/luci-static/resources/view/poemgr.js:219
+msgid "Ports"
+msgstr ""
+
+#: applications/luci-app-poemgr/htdocs/luci-static/resources/view/poemgr.js:168
+msgid "Power"
+msgstr ""
+
+#: applications/luci-app-poemgr/htdocs/luci-static/resources/view/poemgr.js:142
+msgid "Power budget"
+msgstr ""
+
+#: applications/luci-app-poemgr/htdocs/luci-static/resources/view/poemgr.js:30
+msgid "Power budget exceeded"
+msgstr ""
+
+#: applications/luci-app-poemgr/htdocs/luci-static/resources/view/poemgr.js:178
+msgid "Powered"
+msgstr ""
+
+#: applications/luci-app-poemgr/htdocs/luci-static/resources/view/poemgr.js:245
+msgid "Replace firmware…"
+msgstr ""
+
+#: applications/luci-app-poemgr/htdocs/luci-static/resources/view/poemgr.js:95
+msgid "Running"
+msgstr ""
+
+#: applications/luci-app-poemgr/htdocs/luci-static/resources/view/poemgr.js:182
+msgid "Searching"
+msgstr ""
+
+#: applications/luci-app-poemgr/htdocs/luci-static/resources/view/poemgr.js:32
+msgid "Short circuit"
+msgstr ""
+
+#: applications/luci-app-poemgr/htdocs/luci-static/resources/view/poemgr.js:135
+#: applications/luci-app-poemgr/htdocs/luci-static/resources/view/poemgr.js:206
+msgid "Show"
+msgstr ""
+
+#: applications/luci-app-poemgr/htdocs/luci-static/resources/view/poemgr.js:34
+msgid "Signature resistance too high"
+msgstr ""
+
+#: applications/luci-app-poemgr/htdocs/luci-static/resources/view/poemgr.js:33
+msgid "Signature resistance too low"
+msgstr ""
+
+#: applications/luci-app-poemgr/htdocs/luci-static/resources/view/poemgr.js:147
+#: applications/luci-app-poemgr/htdocs/luci-static/resources/view/poemgr.js:168
+msgid "Status"
+msgstr ""
+
+#: applications/luci-app-poemgr/htdocs/luci-static/resources/view/poemgr.js:388
+msgid "Status of the Power over Ethernet outputs managed by poemgr."
+msgstr ""
+
+#: applications/luci-app-poemgr/htdocs/luci-static/resources/view/poemgr.js:124
+msgid "Supply voltage"
+msgstr ""
+
+#: applications/luci-app-poemgr/htdocs/luci-static/resources/view/poemgr.js:127
+msgid "Temperature"
+msgstr ""
+
+#: applications/luci-app-poemgr/htdocs/luci-static/resources/view/poemgr.js:365
+msgid "The PoE controller did not come up. Look at the system log for details."
+msgstr ""
+
+#: applications/luci-app-poemgr/htdocs/luci-static/resources/view/poemgr.js:316
+msgid ""
+"The firmware in this image has not been tested with OpenWrt. The message "
+"above lists the releases known to work. Install this one only if you are "
+"sure the image is meant for this switch."
+msgstr ""
+
+#: applications/luci-app-poemgr/htdocs/luci-static/resources/view/poemgr.js:258
+msgid "The firmware is loaded when PoE is enabled in /etc/config/poemgr."
+msgstr ""
+
+#: applications/luci-app-poemgr/htdocs/luci-static/resources/view/poemgr.js:229
+msgid ""
+"This switch uses a Realtek RTL8238B PoE controller, which needs firmware "
+"that cannot be distributed with OpenWrt."
+msgstr ""
+
+#: applications/luci-app-poemgr/htdocs/luci-static/resources/view/poemgr.js:221
+msgid "Total power drawn: %s"
+msgstr ""
+
+#: applications/luci-app-poemgr/htdocs/luci-static/resources/view/poemgr.js:112
+msgid "Unknown"
+msgstr ""
+
+#: applications/luci-app-poemgr/htdocs/luci-static/resources/view/poemgr.js:39
+msgid "Unknown fault"
+msgstr ""
+
+#: applications/luci-app-poemgr/htdocs/luci-static/resources/view/poemgr.js:314
+msgid "Unknown firmware"
+msgstr ""
+
+#: applications/luci-app-poemgr/htdocs/luci-static/resources/view/poemgr.js:345
+msgid "Upload failed: %s"
+msgstr ""
+
+#: applications/luci-app-poemgr/htdocs/luci-static/resources/view/poemgr.js:245
+msgid "Upload image…"
+msgstr ""
+
+#: applications/luci-app-poemgr/htdocs/luci-static/resources/view/poemgr.js:121
+msgid "Upload required, see below"
+msgstr ""
+
+#: applications/luci-app-poemgr/htdocs/luci-static/resources/view/poemgr.js:120
+msgid "Version %s, loaded"
+msgstr ""
+
+#: applications/luci-app-poemgr/htdocs/luci-static/resources/view/poemgr.js:169
+msgid "Voltage"
+msgstr ""

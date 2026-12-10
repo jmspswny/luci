@@ -1,0 +1,26 @@
+{
+	"luci-app-poemgr": {
+		"description": "Grant access to PoE status and PoE controller firmware installation",
+		"read": {
+			"cgi-io": [ "exec" ],
+			"file": {
+				"/lib/firmware/rtl8238b-pse.bin": [ "list" ],
+				"/sbin/poemgr show": [ "exec" ],
+				"/usr/sbin/rtl8238b-fw-install": [ "list" ]
+			},
+			"ubus": {
+				"file": [ "exec", "stat" ]
+			},
+			"uci": [ "poemgr" ]
+		},
+		"write": {
+			"cgi-io": [ "upload" ],
+			"file": {
+				"/etc/init.d/poemgr reload": [ "exec" ],
+				"/tmp/rtl8238b-fw-image.bin": [ "write" ],
+				"/usr/sbin/rtl8238b-fw-install /tmp/rtl8238b-fw-image.bin": [ "exec" ],
+				"/usr/sbin/rtl8238b-fw-install -f /tmp/rtl8238b-fw-image.bin": [ "exec" ]
+			}
+		}
+	}
+}
